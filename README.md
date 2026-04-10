@@ -1,4 +1,4 @@
-# AI vs Human Text Detector — Deployment Guide
+# AI vs Human Text Detector
 
 ## Structure
 ```
